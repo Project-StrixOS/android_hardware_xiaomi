@@ -5,7 +5,7 @@
 -->
 <!-- The app is device/lineage/atv/apps/RemoteButtons; this adds the Xiaomi remote programmer -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.lineageos.remotebuttons">
+    package="org.strixos.remotebuttons">
 
     <application>
         <meta-data
