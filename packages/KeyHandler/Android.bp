@@ -17,7 +17,7 @@ android_app {
     static_libs: [
         "kotlinx_coroutines",
         "kotlinx_coroutines_android",
-        "org.lineageos.settings.resources",
+        "org.los.settings.resources",
     ],
 
     optimize: {
@@ -27,6 +27,10 @@ android_app {
     },
 
     required: ["privapp-permissions-keyhandler-xiaomi"],
+
+    aaptflags: [
+        "--rename-manifest-package", "org.strixos.keyhandler.xiaomi",
+    ],
 }
 
 prebuilt_etc {
