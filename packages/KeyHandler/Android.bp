@@ -17,7 +17,7 @@ android_app {
     static_libs: [
         "kotlinx_coroutines",
         "kotlinx_coroutines_android",
-        "org.los.settings.resources",
+        "org.lineageos.settings.resources",
     ],
 
     optimize: {
